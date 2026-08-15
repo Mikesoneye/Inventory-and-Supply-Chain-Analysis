@@ -97,7 +97,8 @@ DAX measures were created to calculate and analyze:
 The Power BI dashboard was developed to provide an interactive view of inventory and supply chain performance.
 
 Overall Dashboard
-<img width="1121" height="526" alt="225" src="https://github.com/user-attachments/assets/347b65a1-ec74-460c-9933-cca9ab0425e8" />
+<img width="1142" height="641" alt="dashboard 1" src="https://github.com/user-attachments/assets/16c1cf5b-6d55-4320-9896-3cbee5380722" />
+
 
 ## Key Findings
 1. **Warehouse Capacity Is Significantly Underutilized:**
@@ -106,22 +107,22 @@ The overall warehouse utilization rate was 34.08%, compared with a target of 75%
 
 2. **Inventory Takes an Average of 16 Days to Sell:**
 The overall inventory takes approximately 16 days to sell. However, inventory movement varies across warehouses and regions. The shortest DSI observed was 14 days, recorded by Warehouse 1 in the East, South, and North regions and Warehouse 3 in the West.
-<img width="443" height="326" alt="33" src="https://github.com/user-attachments/assets/52a45b3b-d67b-4711-9855-b6f3637baaa3" />
+<img width="373" height="312" alt="Change dsi by regon and warehouse" src="https://github.com/user-attachments/assets/92408df8-f73b-4773-bd2c-3d04a8f702c0" />
 
 3. **Inventory Availability Was Particularly Low in 2021:**
 In 2021, Accessories was the only available inventory category, with just 2,942 units recorded. This coincided with the lowest recorded unit sales in 2021, at 741 units, indicating a potential relationship between limited inventory availability and sales performance.
-<img width="558" height="341" alt="4444" src="https://github.com/user-attachments/assets/93fbd87e-ae6a-4450-af60-598f3e498012" />
+<img width="399" height="346" alt="inventory missing 2021" src="https://github.com/user-attachments/assets/617446af-f86c-4ac4-baa9-0f7600c02d7a" />
 
 4. From 2022 to 2024, Average Inventory level has remained within 2500 - 2550 from 2022 to 2024 despite changing total Inventory. This indicates no significant change in total Inventory level during this period
-<img width="508" height="272" alt="Capture" src="https://github.com/user-attachments/assets/43b6a4ba-4ab5-414b-8b96-5225fdfd6b02" />
+<img width="389" height="285" alt="inventory stability" src="https://github.com/user-attachments/assets/e0584651-61ad-451e-8fe6-8e24dfbf12ee" />
 
 5. **Accessories  Has Experienced gradual Increasing average Lead Times:**
 Accessories was the only product category that showed a consistent, gradual increase in average lead time over from 2021 to 2024. This could indicate potential supply chain or procurement challenges that may affect inventory availability and delivery.
-<img width="690" height="341" alt="Capture5555" src="https://github.com/user-attachments/assets/9d2e007a-1ada-403d-bebc-d97dcdeed96c" />
+<img width="503" height="323" alt="avergae lead time per year" src="https://github.com/user-attachments/assets/5f0d511a-bdb5-4c67-a982-91baa3bc175b" />
 
 6. **Unit Sales Growth rate Has Remained Stable since 2022:**
 Unit sales growth has remained relatively stable at approximately 2% since 2022. This indicates relatively consistent sales performance despite changes in inventory levels and category-level inventory efficiency.
-<img width="463" height="232" alt="Capture" src="https://github.com/user-attachments/assets/434bfd4d-33ae-46b6-8802-47ce975932d9" />
+<img width="281" height="303" alt="growth rate of unit" src="https://github.com/user-attachments/assets/323e0df9-7d55-43c9-bed4-432dffe9fd0c" />
 
 7. **Inventory Efficiency Improved for Accessories and Clothing:**
 Accessories and Clothing showed improved inventory movement in 2024 compared with the 2020 baseline.
@@ -134,7 +135,8 @@ This indicates that both categories were moving through inventory faster in 2024
 - Electronics: DSI increased from 14 days to 15 days
 
 This suggests that inventory in these categories is taking longer to sell and may require closer monitoring of demand, purchasing, and replenishment decisions.
-<img width="447" height="269" alt="Capture" src="https://github.com/user-attachments/assets/1a7f71d3-b2ce-4d40-b557-14cb17112bb5" />
+
+<img width="366" height="291" alt="dsi 2020 n 2024" src="https://github.com/user-attachments/assets/2670f2be-bae1-4712-878d-2411e865907c" />
 
 ## Recommendations
 1. **Improve Warehouse Utilization**: With warehouse utilization at 34.08% compared with the 75% target, management should investigate the causes of underutilization.
